@@ -2,14 +2,14 @@
   "name": "devsitarget/sdk-sefin-nfse-php",
   "description": "SDK PHP para integração com a API NFS-e da SEFIN Nacional",
   "type": "library",
-  "version": "1.6.3",
+  "version": "1.6.4",
   "license": "MIT",
   "require": {
-    "php": ">=8.2",
+    "php": ">=8.3",
     "guzzlehttp/guzzle": "^7.5",
     "psr/http-client": "^1.0",
     "psr/http-message": "^1.0 || ^2.0",
-    "robrichards/xmlseclibs": "^4.0",
+    "robrichards/xmlseclibs": "^5.0.3",
     "andrevabo/danfse-nacional": "^1.0"
   },
   "require-dev": {
