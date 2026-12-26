@@ -8,7 +8,6 @@ use DOMDocument;
 use DOMXPath;
 use SefinSdk\Exception\ValidationException;
 
-// xmlseclibs v4
 use RobRichards\XMLSecLibs\XMLSecurityDSig;
 use RobRichards\XMLSecLibs\XMLSecurityKey;
 
